@@ -19,3 +19,5 @@ numpy
 pytesseract
 
 arxiv
+
+# 설치 코드: pip install -r requirements.txt

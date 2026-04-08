@@ -1,0 +1,6 @@
+# 깃허브에 올라가지 말아야 할 파일이나 폴더 설정
+app/__pycache__/
+vector_store/
+uploads/
+.env
+venv/

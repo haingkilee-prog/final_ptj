@@ -10,9 +10,9 @@ LangGraph 멀티 에이전트로 요약부터 Q&A까지 제공하는 프로젝�
 3. 한계점 정리
 4. 재현성 체크
 5. 비교 분석
-6. RAG 기반 논문 Q&A
+6. RAG 기반 논문 Q&A : chroma vector 검색으로
 7. 그림에 대한 OCR/비전 요약
-8. arXiv MCP 기반 유사 논문 자동 추천 + 키워드 재검색
+8. arXiv MCP 기반 유사 논문 자동 추천 + 키워드 재검색    MCP는 API의 일종.
 
 ---
 
@@ -34,7 +34,7 @@ LangGraph 멀티 에이전트로 요약부터 Q&A까지 제공하는 프로젝�
 ```text
 final_project/
   app/
-    main.py         # FastAPI 엔트리포인트, API 라우트
+    main.py         # FastAPI 엔트리포인트, API 라우트- 실행파일
     graph.py        # LangGraph 멀티 에이전트 오케스트레이션
     pdf_utils.py    # PDF 텍스트/표/캡션/참고문헌 추출
     rag.py          # Chroma 인덱싱 + RAG 질의응답
@@ -49,6 +49,20 @@ final_project/
     app.js          # 프론트 로직(API 호출/렌더링)
   uploads/          # 업로드된 PDF 저장
   vector_store/     # 문서별 Chroma 인덱스 저장
-  requirements.txt
+  requirements.txt  # 설치 파일들
   .env
 ```    
+
+### 가상환경 만들기
+``` Terminal
+python -m venv venv
+```
+
+
+``` Terminal
+.\venv\Scripts\Activate
+
+
+```Terminal
+pip install -r requirements.txt
+```
